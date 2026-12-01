@@ -28,6 +28,7 @@ addon | version | maintainers | summary
 [shopinvader_product_brand_tag](shopinvader_product_brand_tag/) | 18.0.1.0.0 |  | Index Product Brand Tags in Shopinvader
 [shopinvader_product_description](shopinvader_product_description/) | 18.0.1.0.0 |  | Description fields for Shopinvader
 [shopinvader_product_hierarchical_category](shopinvader_product_hierarchical_category/) | 18.0.1.0.0 |  | Add the hierarchicalCategories field in the product index required for faceting
+[shopinvader_product_new](shopinvader_product_new/) | 18.0.1.0.0 |  | Shopinvader product new
 [shopinvader_product_sale_packaging](shopinvader_product_sale_packaging/) | 18.0.1.0.0 |  | Shopinvader Product Sale Packaging
 [shopinvader_product_seo](shopinvader_product_seo/) | 18.0.1.0.0 |  | SEO fields for Shopinvader
 [shopinvader_product_url](shopinvader_product_url/) | 18.0.1.0.0 |  | Generate url for product and category
